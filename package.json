@@ -1,0 +1,12 @@
+{
+  "name": "kontra-olb",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@8.15.4",
+  "scripts": {
+    "dev:api": "pnpm --filter kontra-olb-api dev",
+    "dev:ui": "pnpm --filter kontra-olb-ui dev",
+    "build:api": "pnpm --filter kontra-olb-api build",
+    "build:ui": "pnpm --filter kontra-olb-ui build"
+  }
+}

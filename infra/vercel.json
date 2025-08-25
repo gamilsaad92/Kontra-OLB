@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ],
+  "buildCommand": "pnpm --filter kontra-olb-ui... install && pnpm --filter kontra-olb-ui... build",
+  "outputDirectory": "ui/dist"
+}
